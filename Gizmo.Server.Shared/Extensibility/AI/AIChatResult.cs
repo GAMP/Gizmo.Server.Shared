@@ -5,7 +5,7 @@ namespace Gizmo.Server.Extensibility
     /// </summary>
     /// <remarks>
     /// Created by providers, so it is a class with init members. Tool calls are not returned here:
-    /// the host's <see cref="IAIToolInvoker"/> records them as they happen.
+    /// the host's tool functions (<see cref="AIChatContext.Tools"/>) record them as they happen.
     /// </remarks>
     public sealed class AIChatResult
     {

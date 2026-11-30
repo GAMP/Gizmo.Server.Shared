@@ -1,19 +1,33 @@
 namespace Gizmo.Server.Extensibility
 {
     /// <summary>
-    /// A search in an <see cref="IAIKnowledgeSource"/>.
+    /// A query of an <see cref="IAIKnowledgeSource"/>: a search, or a list when there is no text.
     /// </summary>
     public sealed class AIKnowledgeQuery
     {
         /// <summary>
-        /// Gets the search text.
+        /// Gets the kind of entries asked for.
         /// </summary>
-        public required string Text { get; init; }
+        public required AIKnowledgeKind Kind { get; init; }
+
+        /// <summary>
+        /// Gets the search text; <c>null</c> asks for the entries of the kind without a text filter.
+        /// </summary>
+        public string? Text { get; init; }
 
         /// <summary>
         /// Gets the maximum number of hits to return.
         /// </summary>
-        public required int MaxResults { get; init; }
+        public int MaxResults { get; init; } = 10;
+
+        /// <summary>
+        /// Gets whether the hits should carry their bodies, saving a <see cref="IAIKnowledgeSource.GetAsync"/> per hit.
+        /// </summary>
+        /// <remarks>
+        /// A request, not a promise: a source may leave <see cref="AIKnowledgeHit.Body"/> empty and the host fetches
+        /// the body itself.
+        /// </remarks>
+        public bool IncludeBody { get; init; }
 
         /// <summary>
         /// Gets the branch to search in; <c>null</c> means only records without a branch scope.

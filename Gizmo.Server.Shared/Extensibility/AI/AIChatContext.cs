@@ -1,3 +1,5 @@
+using Microsoft.Extensions.AI;
+
 namespace Gizmo.Server.Extensibility
 {
     /// <summary>
@@ -30,8 +32,12 @@ namespace Gizmo.Server.Extensibility
         public required IReadOnlyList<AIInstruction> Instructions { get; init; }
 
         /// <summary>
-        /// Gets the tools the caller may use; the only way to call a tool.
+        /// Gets the tools the caller may use in this turn, as functions the host has bound to the caller.
         /// </summary>
-        public required IAIToolInvoker Tools { get; init; }
+        /// <remarks>
+        /// A provider calls a tool only by invoking one of these functions; the host authorizes, limits and
+        /// records every call inside them. Empty when the caller has no tools.
+        /// </remarks>
+        public required IReadOnlyList<AIFunction> Tools { get; init; }
     }
 }

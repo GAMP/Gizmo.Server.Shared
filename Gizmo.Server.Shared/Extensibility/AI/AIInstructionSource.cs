@@ -14,5 +14,10 @@ namespace Gizmo.Server.Extensibility
         /// An instruction written by the venue.
         /// </summary>
         Venue = 1,
+
+        /// <summary>
+        /// An instruction contributed by an integration's knowledge source.
+        /// </summary>
+        Integration = 2,
     }
 }
