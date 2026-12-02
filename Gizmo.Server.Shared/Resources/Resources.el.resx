@@ -1120,6 +1120,24 @@
   <data name="EXCEPTION_ERROR_REFUND_ALREADY_REFUNDED_DESCRIPTION" xml:space="preserve">
     <value>Δεν είναι δυνατή η επιστροφή χρημάτων επειδή έχει ήδη επιστραφεί</value>
   </data>
+  <data name="CAPABILITY_AI_CHAT_DESCRIPTION" xml:space="preserve">
+    <value>Provides AI models for the built-in assistant.</value>
+  </data>
+  <data name="CAPABILITY_AI_CHAT_NAME" xml:space="preserve">
+    <value>AI chat</value>
+  </data>
+  <data name="CAPABILITY_AI_KNOWLEDGE_DESCRIPTION" xml:space="preserve">
+    <value>Provides knowledge the assistant can search.</value>
+  </data>
+  <data name="CAPABILITY_AI_KNOWLEDGE_NAME" xml:space="preserve">
+    <value>AI knowledge</value>
+  </data>
+  <data name="CAPABILITY_AI_TOOLS_DESCRIPTION" xml:space="preserve">
+    <value>Contributes tools to the AI assistant and MCP.</value>
+  </data>
+  <data name="CAPABILITY_AI_TOOLS_NAME" xml:space="preserve">
+    <value>AI tools</value>
+  </data>
   <data name="CAPABILITY_CODE_DISPATCH_DESCRIPTION" xml:space="preserve">
     <value>Παραδίδει κωδικό επιβεβαίωσης στο συνδεδεμένο κανάλι του χρήστη.</value>
   </data>
