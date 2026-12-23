@@ -1,7 +1,7 @@
 namespace Gizmo.Server.Exceptions
 {
     /// <summary>
-    /// Non-fiscal receipt generation and dispatch error codes.
+    /// Non-fiscal receipt generation and send error codes.
     /// </summary>
     public enum NonFiscalReceiptExceptionErrorCode
     {
@@ -33,11 +33,11 @@ namespace Gizmo.Server.Exceptions
         /// <summary>
         /// The receipt could not be sent to the printer.
         /// </summary>
-        TransportFailed = 5,
+        SendFailed = 5,
 
         /// <summary>
-        /// The printer dispatch outcome is unknown.
+        /// The printer send outcome is unknown.
         /// </summary>
-        DispatchOutcomeUnknown = 6,
+        SendOutcomeUnknown = 6,
     }
 }
