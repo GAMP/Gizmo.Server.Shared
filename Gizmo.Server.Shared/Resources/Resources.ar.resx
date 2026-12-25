@@ -430,6 +430,12 @@
   <data name="EXCEPTION_ERROR_PROVIDER_NO_OPTIONS_NAME" xml:space="preserve"> 
     <value>المزود بدون خيارات</value> 
   </data> 
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>لا يمكن استرداد دفعة البطاقة بعد لأن الحد الأدنى للمدة المحددة منذ الدفع لم ينقضِ</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>استرداد البطاقة غير متاح بعد</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve"> 
     <value>خطأ غير محدد أثناء تنفيذ التحكم عن بُعد</value> 
   </data> 

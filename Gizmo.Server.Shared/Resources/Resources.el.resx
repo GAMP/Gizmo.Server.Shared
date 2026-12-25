@@ -625,6 +625,12 @@
   <data name="EXCEPTION_ERROR_PROVIDER_NO_OPTIONS_NAME" xml:space="preserve">
     <value>Πάροχος χωρίς επιλογές</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>Η πληρωμή με κάρτα δεν μπορεί ακόμη να επιστραφεί, επειδή δεν έχει παρέλθει ο ελάχιστος ρυθμισμένος χρόνος από την πληρωμή</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>Η επιστροφή στην κάρτα δεν είναι ακόμη διαθέσιμη</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve">
     <value>Μη καθορισμένο σφάλμα κατά την εκτέλεση απομακρυσμένου ελέγχου</value>
   </data>

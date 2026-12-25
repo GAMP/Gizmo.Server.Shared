@@ -430,6 +430,12 @@
   <data name="EXCEPTION_ERROR_PROVIDER_NO_OPTIONS_NAME" xml:space="preserve"> 
     <value>Провайдер без вариантов</value> 
   </data> 
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>Оплату по карте пока нельзя вернуть: с момента оплаты ещё не прошло минимальное время, заданное в настройках</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>Возврат по карте пока недоступен</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve"> 
     <value>Неуточнённая ошибка при выполнении удалённого управления</value> 
   </data> 

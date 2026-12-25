@@ -378,6 +378,12 @@
   <data name="EXCEPTION_ERROR_PAYMENT_PAYMENTS_EXCEED_OUTSTANDING_DESCRIPTION" xml:space="preserve"> 
     <value>Não é possível executar o pagamento porque o valor excede o saldo pendente.</value> 
   </data> 
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>O pagamento com cartão ainda não pode ser reembolsado porque o tempo mínimo configurado desde o pagamento não decorreu</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>O reembolso no cartão ainda não está disponível</value>
+  </data>
   <data name="EXCEPTION_ERROR_SHIFT_NO_BRANCH_NAME" xml:space="preserve"> 
     <value>Não há filial</value> 
   </data> 

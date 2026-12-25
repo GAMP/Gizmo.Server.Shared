@@ -430,6 +430,12 @@
   <data name="EXCEPTION_ERROR_PROVIDER_NO_OPTIONS_NAME" xml:space="preserve">
     <value>Udbyder uden indstillinger</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>Kortbetalingen kan ikke refunderes endnu, fordi den konfigurerede minimumstid siden betalingen ikke er gået</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>Kortrefusion er ikke tilgængelig endnu</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve">
     <value>Uspecificeret fejl ved udførelse af fjernstyring</value>
   </data>

@@ -619,6 +619,12 @@
   <data name="EXCEPTION_ERROR_PROVIDER_NO_OPTIONS_NAME" xml:space="preserve">
     <value>Proveedor sin opciones</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>El pago con tarjeta aún no se puede reembolsar porque no ha transcurrido el tiempo mínimo configurado desde el pago</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>El reembolso con tarjeta aún no está disponible</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve">
     <value>Error no especificado en el control remoto</value>
   </data>

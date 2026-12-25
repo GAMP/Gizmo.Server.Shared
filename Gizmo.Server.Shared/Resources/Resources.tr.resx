@@ -430,6 +430,12 @@
   <data name="EXCEPTION_ERROR_PROVIDER_NO_OPTIONS_NAME" xml:space="preserve"> 
     <value>Seçeneksiz sağlayıcı</value> 
   </data> 
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_DESCRIPTION" xml:space="preserve">
+    <value>Ödemeden bu yana yapılandırılan asgari süre dolmadığı için kart ödemesi henüz iade edilemez</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
+    <value>Kart iadesi henüz kullanılamıyor</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve"> 
     <value>Uzaktan kontrol sırasında belirsiz hata</value> 
   </data> 
