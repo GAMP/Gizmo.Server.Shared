@@ -631,6 +631,12 @@
   <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
     <value>Η επιστροφή στην κάρτα δεν είναι ακόμη διαθέσιμη</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_DESCRIPTION" xml:space="preserve">
+    <value>Η προθεσμία επιστροφής έχει λήξει. Η επιστροφή και η ακύρωση είναι διαθέσιμες μόνο σε χειριστές με το δικαίωμα «Επιστροφή μετά τη λήξη της προθεσμίας»</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_NAME" xml:space="preserve">
+    <value>Η προθεσμία επιστροφής έχει λήξει</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve">
     <value>Μη καθορισμένο σφάλμα κατά την εκτέλεση απομακρυσμένου ελέγχου</value>
   </data>

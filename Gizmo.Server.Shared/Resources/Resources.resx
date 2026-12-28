@@ -1005,6 +1005,12 @@
   <data name="EXCEPTION_ERROR_REFUND_ALREADY_REFUNDED_DESCRIPTION" xml:space="preserve">
     <value>Cannot refund because it has already been refunded</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_DESCRIPTION" xml:space="preserve">
+    <value>The refund period has expired. Refunding and voiding are available only to operators with the "Refund after the period has expired" permission</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_NAME" xml:space="preserve">
+    <value>Refund period has expired</value>
+  </data>
   <data name="EXCEPTION_ERROR_CART_INVALID_CART_ID_NAME" xml:space="preserve">
     <value>Invalid cart</value>
   </data>

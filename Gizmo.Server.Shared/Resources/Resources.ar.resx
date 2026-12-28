@@ -436,6 +436,12 @@
   <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
     <value>استرداد البطاقة غير متاح بعد</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_DESCRIPTION" xml:space="preserve">
+    <value>انتهت مهلة الاسترداد. الاسترداد والإلغاء متاحان فقط للمشغلين الذين لديهم صلاحية "الاسترداد بعد انتهاء المهلة"</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_NAME" xml:space="preserve">
+    <value>انتهت مهلة الاسترداد</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve"> 
     <value>خطأ غير محدد أثناء تنفيذ التحكم عن بُعد</value> 
   </data> 

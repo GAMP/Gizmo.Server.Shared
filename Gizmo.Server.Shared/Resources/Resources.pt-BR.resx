@@ -384,6 +384,12 @@
   <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
     <value>O reembolso no cartão ainda não está disponível</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_DESCRIPTION" xml:space="preserve">
+    <value>O prazo de reembolso expirou. O reembolso e a anulação estão disponíveis apenas para operadores com a permissão "Reembolso após o fim do prazo"</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_NAME" xml:space="preserve">
+    <value>O prazo de reembolso expirou</value>
+  </data>
   <data name="EXCEPTION_ERROR_SHIFT_NO_BRANCH_NAME" xml:space="preserve"> 
     <value>Não há filial</value> 
   </data> 

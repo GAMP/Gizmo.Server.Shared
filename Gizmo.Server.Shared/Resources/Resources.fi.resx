@@ -436,6 +436,12 @@
   <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
     <value>Korttipalautus ei ole vielä käytettävissä</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_DESCRIPTION" xml:space="preserve">
+    <value>Palautusaika on päättynyt. Palautus ja mitätöinti ovat vain niiden operaattoreiden käytettävissä, joilla on oikeus "Palautus määräajan jälkeen"</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_NAME" xml:space="preserve">
+    <value>Palautusaika on päättynyt</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve">
     <value>Uspecificeret fejl ved udførelse af fjernstyring</value>
   </data>

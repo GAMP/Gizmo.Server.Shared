@@ -436,6 +436,12 @@
   <data name="EXCEPTION_ERROR_REFUND_TIME_RESTRICTED_NAME" xml:space="preserve">
     <value>Kart iadesi henüz kullanılamıyor</value>
   </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_DESCRIPTION" xml:space="preserve">
+    <value>İade süresi doldu. İade ve iptal yalnızca "Süre dolduktan sonra iade" iznine sahip operatörler tarafından yapılabilir</value>
+  </data>
+  <data name="EXCEPTION_ERROR_REFUND_PERIOD_EXPIRED_NAME" xml:space="preserve">
+    <value>İade süresi doldu</value>
+  </data>
   <data name="EXCEPTION_ERROR_REMOTE_CONTROL_ERROR_DESCRIPTION" xml:space="preserve"> 
     <value>Uzaktan kontrol sırasında belirsiz hata</value> 
   </data> 
