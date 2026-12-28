@@ -69,6 +69,21 @@ namespace Gizmo.Server.Extensibility
         public double? AvailableCreditedTime { get; set; }
 
         /// <summary>
+        /// Gets or sets the moment, in UTC, at which the running session of the user will be ended for a reservation
+        /// on its host. A <see langword="null"/> value indicates that no reservation limits the time.
+        /// </summary>
+        /// <remarks>
+        /// <see cref="AvailableTime"/> and <see cref="AvailableCreditedTime"/> already stop at this moment.
+        /// </remarks>
+        public DateTime? ReservationCutoffTime { get; set; }
+
+        /// <summary>
+        /// Gets or sets the id of the reservation behind <see cref="ReservationCutoffTime"/>.
+        /// A <see langword="null"/> value indicates that no reservation limits the time.
+        /// </summary>
+        public int? ReservationCutoffId { get; set; }
+
+        /// <summary>
         /// Gets the available balance (deposits minus all outstanding amounts).
         /// </summary>
         public decimal Balance => Deposits - OnInvoicedUsage - OnActiveUsage - OnInvoices;
