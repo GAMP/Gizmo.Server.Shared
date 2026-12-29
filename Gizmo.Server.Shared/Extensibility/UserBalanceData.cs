@@ -84,6 +84,49 @@ namespace Gizmo.Server.Extensibility
         public int? ReservationCutoffId { get; set; }
 
         /// <summary>
+        /// Gets or sets the time, in seconds, <see cref="AvailableTime"/> would be without the reservation.
+        /// Meaningful only together with <see cref="ReservationCutoffTime"/>; a <see langword="null"/> value then
+        /// indicates unlimited time.
+        /// </summary>
+        public double? TimeWithoutReservation { get; set; }
+
+        /// <summary>
+        /// Gets or sets the moment, in UTC, at which a reservation on the user's host ends the session, when that
+        /// reservation is what limits <see cref="AvailableCreditedTime"/>.
+        /// A <see langword="null"/> value indicates that no reservation limits the credited time.
+        /// </summary>
+        /// <remarks>
+        /// A reservation can limit the credited time while the balance is what ends the plain time,
+        /// so this is not always set together with <see cref="ReservationCutoffTime"/>.
+        /// </remarks>
+        public DateTime? CreditedReservationCutoffTime { get; set; }
+
+        /// <summary>
+        /// Gets or sets the time, in seconds, <see cref="AvailableCreditedTime"/> would be without the reservation.
+        /// Meaningful only together with <see cref="CreditedReservationCutoffTime"/>; a <see langword="null"/> value
+        /// then indicates unlimited time.
+        /// </summary>
+        public double? CreditedTimeWithoutReservation { get; set; }
+
+        /// <summary>
+        /// Gets or sets the moment, in UTC, since which a reservation the user is not part of holds the user's host
+        /// while the session is left running.
+        /// A <see langword="null"/> value indicates that there is no such reservation.
+        /// </summary>
+        /// <remarks>
+        /// Set only where sessions are kept running when a reservation starts: nothing is cut and nobody is logged
+        /// out there, so neither <see cref="ReservationCutoffTime"/> nor <see cref="CreditedReservationCutoffTime"/> is set.
+        /// This is when the reservation began to hold the host, which can be before the user sat down:
+        /// it reads as "holds this host since", not as "in conflict since".
+        /// </remarks>
+        public DateTime? ReservationConflictTime { get; set; }
+
+        /// <summary>
+        /// Gets or sets the id of the reservation behind <see cref="ReservationConflictTime"/>.
+        /// </summary>
+        public int? ReservationConflictId { get; set; }
+
+        /// <summary>
         /// Gets the available balance (deposits minus all outstanding amounts).
         /// </summary>
         public decimal Balance => Deposits - OnInvoicedUsage - OnActiveUsage - OnInvoices;
